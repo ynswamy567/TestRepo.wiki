@@ -1,0 +1,2 @@
+Welcome to the TestRepo wiki!
+This is the place where you can find the Information about the the Test Repository that is created for the purpose of Testing the using of GitHub in our Application Development.
